@@ -2,9 +2,9 @@
 
 # Lena Fedchenko
 
-### Backend Developer
+### Full Stack Developer
 
-I build backend services, REST APIs, database-driven applications, and real-time features using Python, Go, and Node.js.
+I build full stack web applications: backend on Node.js and Python, frontend on React and Next.js.
 
 </div>
 
@@ -12,12 +12,13 @@ I build backend services, REST APIs, database-driven applications, and real-time
 
 ## About me
 
-- Backend Developer with nearly one year of commercial experience
-- Building **REST APIs, authentication systems, and backend services**
-- Working with **Python, FastAPI, Flask, Go, Node.js, PostgreSQL, SQLAlchemy, and Docker**
+- Full Stack Developer with nearly one year of commercial experience
+- **Backend:** Node.js and Python (FastAPI, Flask): REST APIs, authentication systems, backend services
+- **Frontend:** React and Next.js: responsive and interactive user interfaces
+- Working with **PostgreSQL, SQLAlchemy, and Docker**
 - Experience with **JWT authentication and WebSockets**
-- Also working with **React and React Native**
-- Interested in **backend architecture, databases, performance, and scalable applications**
+- Also working with **React Native**
+- Interested in **full stack architecture, databases, performance, and scalable applications**
 
 ---
 
@@ -26,7 +27,13 @@ I build backend services, REST APIs, database-driven applications, and real-time
 ### Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,go,nodejs" />
+  <img src="https://skillicons.dev/icons?i=nodejs,python,fastapi,flask" />
+</p>
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,js,html,css" />
 </p>
 
 ### Databases
@@ -39,12 +46,6 @@ I build backend services, REST APIs, database-driven applications, and real-time
 
 <p>
   <img src="https://skillicons.dev/icons?i=docker,git,github,postman" />
-</p>
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,js,html,css" />
 </p>
 
 ### Mobile
